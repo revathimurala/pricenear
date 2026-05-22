@@ -5,8 +5,8 @@
   "type": "module",
   "homepage": "https://revathimurala.github.io/pricenear",
   "scripts": {
-    "dev": "vite",
-    "build": "vite build",
+    "dev": "node init && vite",
+    "build": "node init && vite build",
     "lint": "eslint .",
     "preview": "vite preview",
     "predeploy": "npm run build",
